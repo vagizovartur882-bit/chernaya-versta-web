@@ -4,7 +4,7 @@
 // Incrementing CACHE_VERSION will kick off the install event and force
 // previously cached resources to be updated from the network.
 /** @type {string} */
-const CACHE_VERSION = '1797433065|5536951';
+const CACHE_VERSION = '1797434336|2889450';
 /** @type {string} */
 const CACHE_PREFIX = 'Чёрная Верста-sw-cache-';
 const CACHE_NAME = CACHE_PREFIX + CACHE_VERSION;

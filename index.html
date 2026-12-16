@@ -93,9 +93,12 @@ body {
 		<link id="-gd-engine-icon" rel="icon" type="image/png" href="index.icon.png" />
 <link rel="apple-touch-icon" href="index.apple-touch-icon.png"/>
 <link rel="manifest" href="index.manifest.json">
+<meta name='viewport' content='width=device-width, initial-scale=1, user-scalable=no, viewport-fit=cover'>
 <meta name='apple-mobile-web-app-capable' content='yes'>
-<style>#rot{display:none;position:fixed;inset:0;z-index:9;background:#000;color:#ddd;font:22px sans-serif;align-items:center;justify-content:center;text-align:center}@media (orientation:portrait){#rot{display:flex}}</style>
-<script>addEventListener('DOMContentLoaded',function(){var d=document.createElement('div');d.id='rot';d.textContent='Поверните телефон горизонтально';document.body.appendChild(d)})</script>
+<meta name='mobile-web-app-capable' content='yes'>
+<meta name='apple-mobile-web-app-status-bar-style' content='black-translucent'>
+<style>html,body{width:100%;height:100%;position:fixed;inset:0}#canvas{position:fixed;left:0;top:0}#rot{display:none;position:fixed;inset:0;z-index:9;background:#000;color:#ddd;font:22px sans-serif;align-items:center;justify-content:center;text-align:center}@media (orientation:portrait){#rot{display:flex}}</style>
+<script>addEventListener('DOMContentLoaded',function(){var d=document.createElement('div');d.id='rot';d.textContent='Поверните телефон горизонтально';document.body.appendChild(d)});function fz(){scrollTo(0,0);dispatchEvent(new Event('resize'))}addEventListener('orientationchange',function(){setTimeout(fz,300);setTimeout(fz,900)});addEventListener('load',function(){setTimeout(fz,500)})</script>
 	</head>
 	<body>
 		<canvas id="canvas">
